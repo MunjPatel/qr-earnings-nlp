@@ -1,0 +1,17 @@
+{
+  "n_events": 589,
+  "n_tickers": 40,
+  "oos_start": "2025-01-01",
+  "car_window": [
+    -1,
+    1
+  ],
+  "filed_min": "2023-04-03",
+  "filed_max": "2026-11-19",
+  "oos_lm_car_ic": 0.018068252150458534,
+  "oos_sup_car_ic": -0.07783703359181467,
+  "oos_sup_minus_lm_ic": -0.0959052857422732,
+  "n_is": 268,
+  "n_oos": 321,
+  "n_total": 589
+}
