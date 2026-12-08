@@ -12,6 +12,9 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://qr-earnings-nlp.streamlit.app/](https://qr-earnings-nlp.streamlit.app/)
 Read `outputs/RESEARCH_MEMO.md` for OOS rank IC and the kill decision.
 
 ## Sources
